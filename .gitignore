@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+
+# Local SQLite database & user data
+data/
+*.db
+*.db.tmp
+*.sqlite
+
+# Standalone Windows binaries (distributed via GitHub Releases)
+ClarityLearn.exe
+*.exe
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

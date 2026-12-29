@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --bg-app: #f7f5ee;
+    --bg-panel: #ffffff;
+    --bg-subtle: #efece2;
+    --border-ink: #111111;
+    --border-soft: #ded9cb;
+    --text-primary: #111111;
+    --text-secondary: #5c584f;
+    --accent-vox: #fff200;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --bg-app: #0e0e0d;
+    --bg-panel: #161614;
+    --bg-subtle: #1f1e1b;
+    --border-ink: #f4f1e8;
+    --border-soft: #2b2a26;
+    --text-primary: #f4f1e8;
+    --text-secondary: #9c988c;
+    --accent-vox: #f5e626;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--bg-app);
+    color: var(--text-primary);
+    font-family: 'Plus Jakarta Sans', 'Segoe UI Variable', 'Segoe UI', system-ui, sans-serif;
+  }
+}
+
+.titlebar-drag {
+  -webkit-app-region: drag;
+}
+
+.titlebar-no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* Crisp architectural scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(92, 88, 79, 0.32);
+  border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(92, 88, 79, 0.55);
+}
+
+/* Editorial dot-grid background for canvas & stage */
+.vox-grid-bg {
+  background-image: radial-gradient(rgba(17, 17, 17, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+.dark .vox-grid-bg {
+  background-image: radial-gradient(rgba(244, 241, 232, 0.11) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Vox signature yellow highlighter marker sweep */
+.vox-highlight {
+  background: linear-gradient(180deg, transparent 52%, #fff200 52%, #fff200 94%, transparent 94%);
+  padding: 0 3px;
+}
+
+.dark .vox-highlight {
+  background: linear-gradient(180deg, transparent 58%, rgba(245, 230, 38, 0.28) 58%, rgba(245, 230, 38, 0.28) 95%, transparent 95%);
+  color: #f5e626;
+  padding: 0 3px;
+}
+
+/* Tactile pressable editorial button */
+.vox-btn-primary {
+  background-color: #fff200;
+  color: #111111;
+  border: 1.5px solid #111111;
+  box-shadow: 3px 3px 0px #111111;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.15s ease;
+}
+
+.vox-btn-primary:hover:not(:disabled) {
+  background-color: #ffe600;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #111111;
+}
+
+.vox-btn-primary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #111111;
+}
+
+.dark .vox-btn-primary {
+  background-color: #f5e626;
+  color: #0e0e0d;
+  border: 1.5px solid #f5e626;
+  box-shadow: 3px 3px 0px rgba(245, 230, 38, 0.28);
+}
+
+.dark .vox-btn-primary:hover:not(:disabled) {
+  background-color: #fff24a;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px rgba(245, 230, 38, 0.42);
+}
+
+.dark .vox-btn-primary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px rgba(245, 230, 38, 0.2);
+}
+
+/* Mermaid SVG crisp rendering */
+.mermaid-stage svg {
+  max-width: none !important;
+  height: auto;
+  user-select: none;
+}
