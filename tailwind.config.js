@@ -5,8 +5,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        serif: ['Fraunces', 'Georgia', 'Times New Roman', 'serif'],
-        sans: ['Plus Jakarta Sans', 'Segoe UI Variable', 'Segoe UI', 'system-ui', 'sans-serif'],
+        serif: ['Fraunces', 'Vazirmatn', 'Georgia', 'Times New Roman', 'serif'],
+        sans: ['Plus Jakarta Sans', 'Vazirmatn', 'Segoe UI Variable', 'Segoe UI', 'system-ui', 'sans-serif'],
         mono: ['IBM Plex Mono', 'Cascadia Code', 'Consolas', 'monospace'],
       },
       colors: {

@@ -76,16 +76,16 @@ export const FollowUpChat: React.FC<FollowUpChatProps> = ({ messages, isAsking, 
             <div
               key={m.id}
               dir="auto"
-              className={`p-4 border ${
+              className={`p-5 border ${
                 m.role === 'user'
-                  ? 'ml-10 bg-vox-paperAlt/80 dark:bg-vox-obsidian border-vox-ink/25 dark:border-[#3a3933]'
-                  : 'mr-10 bg-vox-paperCard dark:bg-[#1c1b18] border-l-4 border-l-vox-yellow dark:border-l-vox-yellowDark border-vox-ink/15 dark:border-[#2f2e29]'
+                  ? 'ms-10 bg-vox-paperAlt/80 dark:bg-vox-obsidian border-vox-ink/25 dark:border-[#3a3933]'
+                  : 'me-6 bg-vox-paperCard dark:bg-[#1c1b18] border-s-4 border-s-vox-yellow dark:border-s-vox-yellowDark border-vox-ink/15 dark:border-[#2f2e29]'
               }`}
             >
-              <div className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-vox-muted dark:text-[#9c988c] mb-1.5">
+              <div className="font-mono text-[10px] font-bold uppercase tracking-[0.16em] text-vox-muted dark:text-[#9c988c] mb-2">
                 {m.role === 'user' ? 'YOU ASKED' : 'CLARITY DESK'}
               </div>
-              <div className="text-sm text-vox-ink dark:text-vox-bone">
+              <div className="text-[14.5px] text-vox-ink dark:text-vox-bone">
                 <MarkdownView content={m.content} />
               </div>
             </div>
